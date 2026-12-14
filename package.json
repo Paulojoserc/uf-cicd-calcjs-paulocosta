@@ -9,7 +9,11 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
+  "files": [
+    "src/"
+  ],
   "devDependencies": {
     "jest": "^30.5.2"
   }
+  
 }

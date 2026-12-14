@@ -1,6 +1,6 @@
 {
   "name": "uf-cicd-calcjs-paulocosta",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Calculadora em JavaScript para estudo de CI/CD",
   "main": "src/calculadora.js",
   "scripts": {

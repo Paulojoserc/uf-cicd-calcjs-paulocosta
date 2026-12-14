@@ -24,8 +24,8 @@ jobs:
           node-version: '20'
 
       # Passo 3: Instalar dependências do projeto
-      - name: Update npm
-        run: npm install -g npm@11
+      - name: Install dependencies
+        run: npm install
 
       # Passo 4: Rodar análise de código com SonarCloud
       - name: SonarCloud Scan
@@ -56,9 +56,9 @@ jobs:
         with:
           node-version: '20'
 
-      # Passo 3: Atualizar o npm (necessário para Trusted Publishing)
+      # Passo 3: Atualizar o npm (Trusted Publishing exige npm 11.5.1 ou superior, e a série 11 é compatível com Node 20)
       - name: Update npm
-        run: npm install -g npm@latest
+        run: npm install -g npm@11
 
       # Passo 4: Publicar no npm via Trusted Publishing (sem token)
       - name: Publish to npm

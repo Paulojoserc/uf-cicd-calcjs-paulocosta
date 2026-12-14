@@ -14,5 +14,9 @@
   ],
   "devDependencies": {
     "jest": "^30.5.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Paulojoserc/uf-cicd-calcjs-paulocosta.git"
   }
 }
